@@ -1,4 +1,3 @@
-
 <div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:241343,50:7B3FE4,100:A78BFA&height=160&section=header" width="100%"/>
