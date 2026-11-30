@@ -266,14 +266,13 @@ Selected through ISART Digital's Video Game Creator program to showcase game pro
 
 ## GitHub Activity
 
+## GitHub Activity
+
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=IlyassSt&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IlyassSt&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Most used languages"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=IlyassSt&show_icons=true&hide_border=true&theme=transparent&title_color=A78BFA&icon_color=A78BFA&include_all_commits=true" alt="GitHub Stats"/>
 
-  <br/>
-
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=IlyassSt&bg_color=0D1117&color=C9D1D9&line=A78BFA&point=FFFFFF&area=true&area_color=7B3FE4&hide_border=true" alt="Contribution activity"/>
+  <img width="48%" src="https://streak-stats.demolab.com?user=IlyassSt&theme=transparent&hide_border=true&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub Streak"/>
 
 </div>
 
