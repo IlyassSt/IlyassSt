@@ -273,7 +273,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
 <table>
   <tr>
     <td width="100" align="center">
-      <img src="./assets/favicon.png" width="65" alt="Recognition"/>
+      <img src="./assets/mge" width="65" alt="Recognition"/>
     </td>
     <td>
       <img src="https://img.shields.io/badge/FEATURED_PROJECTS-7B3FE4?style=flat-square"/>
