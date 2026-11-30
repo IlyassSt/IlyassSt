@@ -187,7 +187,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
   </tr>
   <tr>
     <td width="85" align="center">
-      <img src="./assets/hps.png" width="65" alt="HPS"/>
+      <img src="./assets/hps.jpeg" width="65" alt="HPS"/>
     </td>
     <td>
       <h3>Support Technician</h3>
