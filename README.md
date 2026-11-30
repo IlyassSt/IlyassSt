@@ -3,7 +3,9 @@
 
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0D1117,35:241343,75:7B3FE4,100:22D3EE&text=ILYASS%20SALOUT&fontSize=48&fontColor=FFFFFF&stroke=7B3FE4&strokeWidth=1&animation=fadeIn&fontAlignY=45&desc=ENGINEERING%20BEYOND%20BOUNDARIES&descSize=15&descAlignY=65" alt="Ilyass Salout"/>
+<img src="./assets/hero.svg"
+     width="100%"
+     alt="Ilyass Salout — Software Engineer"/>
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=2800&pause=1200&color=A78BFA&center=true&vCenter=true&width=850&height=55&lines=Software+Engineer;Full-Stack+%26+AI+Developer;Building+Intelligent+Systems;Desktop+%26+Mobile+Applications;Game+Development+%26+Creative+Technology" alt="Animated introduction"/>
 
