@@ -129,7 +129,7 @@ A collection of personal, academic, and creative projects exploring different ar
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/w pbot.jpg" width="100%" alt="WPBot"/>
+      <img src="./assets/wpbot.jpg" width="100%" alt="WPBot"/>
       <h3>WPBot</h3>
       <p>Software Development · Automation</p>
       <img src="https://img.shields.io/badge/Automation-7B3FE4?style=flat-square"/>
