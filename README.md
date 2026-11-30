@@ -1,244 +1,303 @@
 
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=700&size=32&duration=3000&pause=1200&color=9B6DFF&center=true&vCenter=true&width=780&height=80&lines=Hey%2C+I'm+Ilyass+Salout+%F0%9F%91%8B;Software+Engineer+%26+Full-Stack+Developer;AI+%26+Intelligent+Systems+Builder;Turning+Ideas+Into+Real+Products" alt="Typing introduction"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:241343,50:7B3FE4,100:A78BFA&height=160&section=header" width="100%"/>
 
-  <h3>Software Engineer · Full-Stack · AI · Creative Technology</h3>
+  <h1>Ilyass Salout</h1>
 
-  <p>
-    I design and build intelligent, scalable, and thoughtfully crafted software.<br/>
-    From AI-powered platforms to desktop tools, mobile apps, and interactive experiences.
-  </p>
+  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=25&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=750&height=50&lines=Software+Engineer;Full-Stack+%26+AI+Developer;Desktop+%26+Mobile+Applications;Game+Development+%26+Creative+Technology" alt="Introduction"/>
 
   <p>
-    <img src="https://img.shields.io/badge/Based_in-Morocco-9B6DFF?style=flat-square" alt="Morocco"/>
-    <img src="https://img.shields.io/badge/Focus-Software_Engineering-1F2937?style=flat-square" alt="Focus"/>
-    <img src="https://komarev.com/ghpvc/?username=IlyassSt&color=9B6DFF&style=flat-square&label=Profile+Views" alt="Views"/>
+    Engineering intelligent software.<br/>
+    Connecting technology, creativity, and real-world problems.
   </p>
 
-  <p>
-    <a href="https://ilyass-portfolio.rf.gd/">
-      <img src="https://img.shields.io/badge/Portfolio-9B6DFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-    </a>
-    <a href="https://www.linkedin.com/in/ilyass-salout/">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="mailto:saloutilyass8@gmail.com">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-    </a>
-  </p>
+  <p>📍 Casablanca-Settat, Morocco</p>
 
-</div>
-
----
-
-### About Me
-
-I'm a **Software Engineer at Beyondcom International Group**, with a Master's degree in **Computer Engineering & Big Data**.
-
-I enjoy building software that solves real problems, whether it's a complex event management platform, an intelligent AI workflow, or a polished application that people actually enjoy using.
-
-My work spans the entire product lifecycle, from architecture and backend engineering to frontend experiences, automation, integrations, and deployment.
-
-- **Currently:** Building digital platforms, desktop applications, and mobile experiences at **Beyondcom**
-- **AI:** LLM integration, RAG, intelligent automation, computer vision, and conversational systems
-- **Engineering:** Full-stack applications, APIs, databases, system integration, and production workflows
-- **Creative side:** UI/UX, interactive experiences, game development, and motion design
-- **Philosophy:** Build useful things. Keep them reliable. Make them feel exceptional.
-- **Languages:** Arabic (Native) · English (C1) · French (C1)
-
----
-
-### Tech & Tools
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,ts,js,php,cs,cpp,c,java&theme=dark" alt="Programming languages"/>
-</p>
-
-**Frontend & Mobile**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,threejs&theme=dark" alt="Frontend technologies"/>
-</p>
-
-React Native concepts · Ionic · Capacitor · GSAP · Inertia.js
-
-**Backend & Databases**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,laravel,nodejs,postgres,mysql,supabase,firebase&theme=dark" alt="Backend technologies"/>
-</p>
-
-REST APIs · SQLAlchemy · Alembic · Livewire · Filament
-
-**AI, Data & Automation**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="AI technologies"/>
-</p>
-
-LLMs · RAG · Prompt Engineering · AI Agents · STT/TTS · Pandas · NumPy · Selenium · API Integrations
-
-**Desktop, DevOps & Cloud**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=electron,docker,git,github,linux,azure,gcp,jenkins&theme=dark" alt="DevOps technologies"/>
-</p>
-
-Windows Applications · CI/CD · FFmpeg · PowerShell · Unix
-
-**Game Development & Creative Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=unity,unreal,blender,figma&theme=dark" alt="Creative development"/>
-</p>
-
-C# · C++ · Interactive 3D · Motion & Interaction Design
-
----
-
-### What I've Been Building
-
-A selection of real-world products and engineering work.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎤 SpeakerStage</h3>
-      <p><b>Presentation & Congress Operations</b></p>
-      <p>A unified desktop ecosystem for speaker preparation, presentation validation, ready-room operations, live presentation control, and recovery workflows.</p>
-      <p><code>Electron</code> <code>TypeScript</code> <code>PowerPoint</code> <code>Windows</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 AI-Powered Startup Platform</h3>
-      <p><b>LLM & Conversational AI</b></p>
-      <p>Built multi-persona AI evaluations, an interactive voice pitch simulator, structured LLM workflows, and persistent conversational memory.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>LLMs</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📋 Congress Abstract Platform</h3>
-      <p><b>Scientific Submission & Review</b></p>
-      <p>An end-to-end workflow for abstract submissions, reviewer assignments, anonymity screening, evaluation, decisions, and author communications.</p>
-      <p><code>Laravel</code> <code>TypeScript</code> <code>MySQL</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📱 SMAAR Mobile App</h3>
-      <p><b>Cross-Platform Congress Experience</b></p>
-      <p>An Android and iOS congress app featuring scientific programs, personalized agendas, speakers, exhibitors, event information, and polished interactions.</p>
-      <p><code>Ionic</code> <code>React</code> <code>Capacitor</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>👥 CVTech</h3>
-      <p><b>Recruitment Management</b></p>
-      <p>A recruitment platform featuring role-based access, candidate profiles, private CV management, job applications, and HR workflows.</p>
-      <p><code>Next.js</code> <code>FastAPI</code> <code>PostgreSQL</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🗺️ Exhibition Management</h3>
-      <p><b>Interactive Event Planning</b></p>
-      <p>A platform for extracting, editing, validating, and visualizing exhibition floor plans in 2D and 3D.</p>
-      <p><code>Interactive UI</code> <code>2D / 3D</code> <code>Automation</code></p>
-    </td>
-  </tr>
-</table>
-
-<sub>Selected professional work. Some projects are internal or proprietary and are not publicly available.</sub>
-
----
-
-### Professional Journey
-
-**Software Engineer — Beyondcom International Group**  
-`October 2026 – Present` · Casablanca, Morocco
-
-Developing full-stack platforms, desktop software, mobile applications, and automation solutions for event and business operations.
-
-- Engineering digital products for international congresses and events.
-- Building presentation management and speaker-ready-room systems.
-- Developing event, recruitment, and scientific workflow platforms.
-- Creating cross-platform applications and integrating intelligent automation.
-
-**Full-Stack & AI Engineering Intern — NexTraction / Epinion.ai**  
-`February 2026 – May 2026`
-
-- Delivered 8+ full-stack features using FastAPI, Next.js, React, and TypeScript.
-- Developed a multi-persona LLM evaluation panel with four investor perspectives.
-- Built an AI voice pitch simulator integrating speech and language models.
-- Implemented structured conversation memory, streaming, and model fallback handling.
-
-**Bilingual Customer Service Advisor — Xceed**  
-`2024`
-
-- Handled high-volume French and English customer support operations.
-- Developed communication, troubleshooting, and problem-solving skills.
-
-**Support Technician — HPS**  
-`October 2023 – April 2024`
-
-- Analyzed payment transaction systems with PL/SQL and Unix/Linux.
-- Worked within a PCI-DSS-regulated environment.
-- Automated operational checks and technical support workflows.
-
-**Full-Stack Developer Intern — HPS**  
-`November 2022 – May 2023`
-
-- Built internal web applications using PHP, Laravel, JavaScript, and MySQL.
-- Implemented browser automation using Python and Selenium.
-- Supported Linux-based deployment and maintenance.
-
----
-
-### Education & Recognition
-
-**Master's in Computer Engineering & Big Data**  
-ENSA Berrechid · 2024–2026
-
-**Professional License in Full-Stack Development & DevOps**  
-FST Settat
-
-**Video Game Creator Program**  
-ISART Digital · 2025  
-Supported by the Ministry of Youth, French Embassy, and UIR.
-
-**Morocco Gaming Expo 2025**  
-Selected to showcase game projects to industry professionals, studios, and investors.
-
----
-
-### GitHub Activity
-
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=IlyassSt&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9B6DFF&icon_color=9B6DFF&text_color=C9D1D9&rank_icon=github" alt="GitHub stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IlyassSt&layout=compact&hide_border=true&bg_color=0D1117&title_color=9B6DFF&text_color=C9D1D9&langs_count=8" alt="Most used languages"/>
-
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=IlyassSt&bg_color=0D1117&color=C9D1D9&line=9B6DFF&point=FFFFFF&area=true&area_color=9B6DFF&hide_border=true" alt="GitHub activity graph"/>
-
-</div>
-
----
-
-<div align="center">
-
-  <h3>Let's Build Something Meaningful.</h3>
-
-  <p>
-    I'm always interested in thoughtful engineering, ambitious ideas,<br/>
-    AI-driven products, and creative collaborations.
-  </p>
-
+  <a href="https://ilyass-portfolio.rf.gd/">
+    <img src="https://img.shields.io/badge/Portfolio-7B3FE4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ilyass-salout/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
   <a href="mailto:saloutilyass8@gmail.com">
-    <img src="https://img.shields.io/badge/Get_in_Touch-9B6DFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in Touch"/>
+    <img src="https://img.shields.io/badge/Email-252525?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 
   <br/><br/>
 
-  <sub>Designed & maintained by <b>Ilyass Salout</b> · 2026</sub>
+  <img src="https://komarev.com/ghpvc/?username=IlyassSt&color=7B3FE4&style=flat-square&label=Profile+Views"/>
+
+</div>
+
+## About Me
+
+<img align="right" src="./assets/timelapse.gif" width="35%" alt="Creative development"/>
+
+I'm a **Software Engineer at Beyondcom International Group**, with a Master's degree in **Computer Engineering & Big Data**.
+
+My interests lie at the intersection of software engineering, artificial intelligence, and creative technology.
+
+I build across different platforms and disciplines, with a focus on performance, reliability, intuitive experiences, and meaningful innovation.
+
+- Software engineering & full-stack development
+- Artificial intelligence, LLMs & RAG
+- Computer vision & machine learning
+- Desktop & cross-platform mobile applications
+- Automation & system integration
+- Game development & interactive experiences
+
+**Languages:** Arabic · English · French
+
+<br clear="both"/>
+
+---
+
+## Technical Expertise
+
+<div align="center">
+
+| Programming Languages | Technologies |
+|:---|:---|
+| Core languages | <img src="https://skillicons.dev/icons?i=python,ts,js,php,cs,cpp,c,java&theme=dark"/> |
+| Frontend | <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark"/> |
+| Backend | <img src="https://skillicons.dev/icons?i=fastapi,flask,laravel,nodejs&theme=dark"/> |
+| AI & Machine Learning | <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv&theme=dark"/> |
+| Databases | <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase&theme=dark"/> |
+| Desktop & Creative | <img src="https://skillicons.dev/icons?i=electron,unity,unreal&theme=dark"/> |
+| Cloud & DevOps | <img src="https://skillicons.dev/icons?i=docker,jenkins,linux,azure,gcp&theme=dark"/> |
+| Developer Tools | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/> |
+
+</div>
+
+<details>
+<summary><b>Additional technologies & areas of expertise</b></summary>
+
+<br/>
+
+**Artificial Intelligence**
+
+LLMs · RAG · AI Agents · Computer Vision · STT/TTS · NLP · Pandas · NumPy
+
+**Application Development**
+
+Ionic · Capacitor · Inertia.js · Filament · Livewire · SQLAlchemy · REST APIs
+
+**Automation & Systems**
+
+Selenium · Web Scraping · FFmpeg · PowerShell · PL/SQL · Unix · CI/CD
+
+**Creative Development**
+
+GSAP · Interactive 3D · UI/UX · Motion Design · Game Programming
+
+</details>
+
+---
+
+## Selected Projects
+
+A collection of personal, academic, and creative projects exploring different areas of technology.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/threadsofmemory.jpg" width="100%" alt="Threads of Memory"/>
+      <h3>Threads of Memory</h3>
+      <p>Game Development · Interactive Experiences</p>
+      <img src="https://img.shields.io/badge/Game_Development-7B3FE4?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/golfverse.png" width="100%" alt="GolfVerse"/>
+      <h3>GolfVerse</h3>
+      <p>Game Development · Creative Technology</p>
+      <img src="https://img.shields.io/badge/Game_Development-7B3FE4?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/tumor.jpg" width="100%" alt="Tumor Detection"/>
+      <h3>Tumor Detection</h3>
+      <p>Artificial Intelligence · Medical Imaging</p>
+      <img src="https://img.shields.io/badge/Machine_Learning-7B3FE4?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/autisme.png" width="100%" alt="Autism Project"/>
+      <h3>Autism Project</h3>
+      <p>Artificial Intelligence · Data Science</p>
+      <img src="https://img.shields.io/badge/Artificial_Intelligence-7B3FE4?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/w pbot.jpg" width="100%" alt="WPBot"/>
+      <h3>WPBot</h3>
+      <p>Software Development · Automation</p>
+      <img src="https://img.shields.io/badge/Automation-7B3FE4?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/builder.jpg" width="100%" alt="Builder"/>
+      <h3>Builder</h3>
+      <p>Software Development · Creative Engineering</p>
+      <img src="https://img.shields.io/badge/Software_Engineering-7B3FE4?style=flat-square"/>
+    </td>
+  </tr>
+</table>
+
+<sub>Professional and proprietary projects are intentionally not showcased here.</sub>
+
+---
+
+## Professional Experience
+
+<table>
+  <tr>
+    <td width="75" align="center">
+      <img src="https://img.shields.io/badge/B-7B3FE4?style=for-the-badge" width="55"/>
+    </td>
+    <td>
+      <b>Software Engineer</b><br/>
+      Beyondcom International Group<br/>
+      <sub>October 2026 — Present · Full-time</sub>
+      <br/><br/>
+      Software engineering, full-stack development, cross-platform applications, intelligent automation, and system integration.
+    </td>
+  </tr>
+  <tr>
+    <td width="75" align="center">
+      <img src="https://img.shields.io/badge/N-252525?style=for-the-badge" width="55"/>
+    </td>
+    <td>
+      <b>Full-Stack & AI Engineering Intern</b><br/>
+      NexTraction / Epinion.ai<br/>
+      <sub>February 2026 — May 2026</sub>
+      <br/><br/>
+      AI-powered applications, conversational systems, LLM integration, RAG, and full-stack engineering.
+    </td>
+  </tr>
+  <tr>
+    <td width="75" align="center">
+      <img src="./assets/xceed.png" width="60"/>
+    </td>
+    <td>
+      <b>Bilingual Customer Service Advisor</b><br/>
+      Xceed<br/>
+      <sub>2024</sub>
+      <br/><br/>
+      Bilingual customer support, communication, and problem-solving.
+    </td>
+  </tr>
+  <tr>
+    <td width="75" align="center">
+      <img src="./assets/hps.png" width="60"/>
+    </td>
+    <td>
+      <b>Support Technician</b><br/>
+      HPS<br/>
+      <sub>October 2023 — April 2024</sub>
+      <br/><br/>
+      Payment systems, database analysis, Unix/Linux, technical operations, and automation within a PCI-DSS environment.
+    </td>
+  </tr>
+  <tr>
+    <td width="75" align="center">
+      <img src="./assets/hps.jpeg" width="60"/>
+    </td>
+    <td>
+      <b>Full-Stack Developer Intern</b><br/>
+      HPS<br/>
+      <sub>November 2022 — May 2023</sub>
+      <br/><br/>
+      Full-stack web applications, process automation, and Linux-based deployment.
+    </td>
+  </tr>
+</table>
+
+---
+
+## Education
+
+<table>
+  <tr>
+    <td width="75" align="center">
+      <img src="./assets/ensa.png" width="60"/>
+    </td>
+    <td>
+      <b>Master's Degree — Computer Engineering & Big Data</b><br/>
+      ENSA Berrechid<br/>
+      <sub>2024 — 2026</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="75" align="center">
+      <img src="./assets/isart.jpg" width="60"/>
+    </td>
+    <td>
+      <b>Video Game Creator Program</b><br/>
+      ISART Digital<br/>
+      <sub>2025 · Ministry of Youth · French Embassy · UIR</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="75" align="center">
+      <img src="./assets/fst.png" width="60"/>
+    </td>
+    <td>
+      <b>Professional License — Full-Stack Development & DevOps</b><br/>
+      FST Settat<br/>
+      <sub>2023 — 2024</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Recognition
+
+<img align="right" src="./assets/favicon.png" width="65"/>
+
+### Morocco Gaming Expo 2025
+
+Selected through ISART Digital's Video Game Creator program to showcase game projects to industry professionals, game studios, investors, and institutional representatives.
+
+<br clear="both"/>
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=IlyassSt&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IlyassSt&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Most used languages"/>
+
+  <br/>
+
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=IlyassSt&bg_color=0D1117&color=C9D1D9&line=A78BFA&point=FFFFFF&area=true&area_color=7B3FE4&hide_border=true" alt="Contribution activity"/>
+
+</div>
+
+---
+
+<div align="center">
+
+  <h3>Curiosity. Creativity. Engineering.</h3>
+
+  <p>
+    Always learning, experimenting, and building.
+  </p>
+
+  <a href="https://ilyass-portfolio.rf.gd/">
+    <img src="https://img.shields.io/badge/Explore_my_Portfolio-7B3FE4?style=for-the-badge&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ilyass-salout/">
+    <img src="https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+  <br/><br/>
+
+  <sub>Designed & maintained by Ilyass Salout</sub>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:241343,50:7B3FE4,100:A78BFA&height=100&section=footer" width="100%"/>
 
 </div>
