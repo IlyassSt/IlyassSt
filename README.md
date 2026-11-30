@@ -266,8 +266,6 @@ Selected through ISART Digital's Video Game Creator program to showcase game pro
 
 ## GitHub Activity
 
-## GitHub Activity
-
 <div align="center">
 
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=IlyassSt&show_icons=true&hide_border=true&theme=transparent&title_color=A78BFA&icon_color=A78BFA&include_all_commits=true" alt="GitHub Stats"/>
