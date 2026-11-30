@@ -474,6 +474,27 @@ profile:
 
 </div>
 
+
+<br/><br/>
+
+<div align="center">
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/IlyassSt/IlyassSt/output/github-snake-dark.svg"/>
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/IlyassSt/IlyassSt/output/github-snake.svg"/>
+    <img
+      width="100%"
+      alt="Animated contribution graph"
+      src="https://raw.githubusercontent.com/IlyassSt/IlyassSt/output/github-snake.svg"/>
+  </picture>
+
+</div>
+
+
 <!-- ==================== CONTACT ==================== -->
 
 <br/>
