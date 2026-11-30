@@ -164,7 +164,7 @@ A collection of personal, academic, and creative projects exploring different ar
   </tr>
   <tr>
     <td width="75" align="center">
-      <img src="./assets/nextraction" width="55"/>
+      <img src="./assets/nextraction.png" width="55"/>
     </td>
     <td>
       <b>Full-Stack & AI Engineering Intern</b><br/>
