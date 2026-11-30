@@ -7,7 +7,7 @@
   <a href="mailto:saloutilyass8@gmail.com"><img src="https://img.shields.io/badge/EMAIL-241343?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divider.svg" width="100%" height="10" alt="Section divider"/>
 
 ## `01` — The Engineer
 
@@ -21,7 +21,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
 
 <img src="./assets/focus.svg" width="100%" alt="Software engineering, AI, cross-platform development and creative technology"/>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divider.svg" width="100%" height="10" alt="Section divider"/>
 
 ## `02` — Technology Arsenal
 
@@ -35,7 +35,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
 | **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=docker,jenkins,linux,azure,gcp&amp;theme=dark&amp;perline=8" height="32" alt="Cloud & DevOps"/><br/><sub>CI/CD · Unix · PowerShell · FFmpeg · API Integration</sub> |
 | **Developer Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&amp;theme=dark&amp;perline=8" height="32" alt="Developer Tools"/> |
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divider.svg" width="100%" height="10" alt="Section divider"/>
 
 <!-- ==================== PROJECTS ==================== -->
 
@@ -133,7 +133,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
 
   <br/>
 
-  <img src="./assets/divider.svg" width="100%" alt=""/>
+  <img src="./assets/divider.svg" width="100%" height="10" alt="Section divider"/>
 
 </div>
 
@@ -146,7 +146,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
     <td width="85" align="center">
       <img src="./assets/beyondcom.jpg" width="65" alt="Beyondcom"/>
     </td>
-    <td width="100%">
+    <td>
       <img src="https://img.shields.io/badge/CURRENT_POSITION-7B3FE4?style=flat-square" alt="Current position"/>
       <h3>Software Engineer</h3>
       <b>Beyondcom International Group</b>
@@ -161,7 +161,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
     <td width="85" align="center">
       <img src="./assets/nextraction.png" width="65" alt="NexTraction"/>
     </td>
-    <td width="100%">
+    <td>
       <h3>Full-Stack & AI Engineering Intern</h3>
       <b>NexTraction / Epinion.ai</b>
       <br/>
@@ -175,7 +175,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
     <td width="85" align="center">
       <img src="./assets/xceed.png" width="65" alt="Xceed"/>
     </td>
-    <td width="100%">
+    <td>
       <h3>Bilingual Customer Service Advisor</h3>
       <b>Xceed</b>
       <br/>
@@ -189,7 +189,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
     <td width="85" align="center">
       <img src="./assets/hps.png" width="65" alt="HPS"/>
     </td>
-    <td width="100%">
+    <td>
       <h3>Support Technician</h3>
       <b>HPS</b>
       <br/>
@@ -203,7 +203,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
     <td width="85" align="center">
       <img src="./assets/hps.jpeg" width="65" alt="HPS"/>
     </td>
-    <td width="100%">
+    <td>
       <h3>Full-Stack Developer Intern</h3>
       <b>HPS</b>
       <br/>
@@ -216,7 +216,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
 </table>
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt=""/>
+  <img src="./assets/divider.svg" width="100%" height="10" alt="Section divider"/>
 </div>
 
 <!-- ==================== EDUCATION ==================== -->
@@ -228,7 +228,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
     <td width="85" align="center">
       <img src="./assets/ensa.png" width="65" alt="ENSA Berrechid"/>
     </td>
-    <td width="100%">
+    <td>
       <h3>Master's Degree</h3>
       <b>Computer Engineering & Big Data</b>
       <br/>
@@ -242,7 +242,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
     <td width="85" align="center">
       <img src="./assets/isart.jpg" width="65" alt="ISART Digital"/>
     </td>
-    <td width="100%">
+    <td>
       <h3>Video Game Creator Program</h3>
       <b>ISART Digital</b>
       <br/>
@@ -254,7 +254,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
     <td width="85" align="center">
       <img src="./assets/fst.png" width="65" alt="FST Settat"/>
     </td>
-    <td width="100%">
+    <td>
       <h3>Professional License</h3>
       <b>Full-Stack Development & DevOps</b>
       <br/>
@@ -273,9 +273,9 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
 <table>
   <tr>
     <td width="100" align="center">
-      <img src="./assets/favicon.png" width="75" alt="Recognition"/>
+      <img src="./assets/favicon.png" width="65" alt="Recognition"/>
     </td>
-    <td width="100%">
+    <td>
       <img src="https://img.shields.io/badge/FEATURED_PROJECTS-7B3FE4?style=flat-square"/>
       <h3>Morocco Gaming Expo 2025</h3>
       Selected through ISART Digital's Video Game Creator program to showcase game projects to industry professionals, game studios, investors, and institutional representatives.
@@ -285,7 +285,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
 </table>
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt=""/>
+  <img src="./assets/divider.svg" width="100%" height="10" alt="Section divider"/>
 </div>
 
 ## `07` — Engineering in Motion
@@ -308,7 +308,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divider.svg" width="100%" height="10" alt="Section divider"/>
 
 <div align="center">
   <img src="./assets/footer.svg" width="100%" alt="Never stop building — Curiosity, creativity, engineering"/>
