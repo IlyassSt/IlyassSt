@@ -152,7 +152,7 @@ A collection of personal, academic, and creative projects exploring different ar
 <table>
   <tr>
     <td width="75" align="center">
-      <img src="https://img.shields.io/badge/B-7B3FE4?style=for-the-badge" width="55"/>
+      <img src="./assets/beyondcom.jpg" width="55"/>
     </td>
     <td>
       <b>Software Engineer</b><br/>
@@ -164,7 +164,7 @@ A collection of personal, academic, and creative projects exploring different ar
   </tr>
   <tr>
     <td width="75" align="center">
-      <img src="https://img.shields.io/badge/N-252525?style=for-the-badge" width="55"/>
+      <img src="./assets/nextraction" width="55"/>
     </td>
     <td>
       <b>Full-Stack & AI Engineering Intern</b><br/>
