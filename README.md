@@ -5,54 +5,31 @@
   <a href="https://ilyass-portfolio.rf.gd/"><img src="https://img.shields.io/badge/PORTFOLIO-7B3FE4?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/ilyass-salout/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:saloutilyass8@gmail.com"><img src="https://img.shields.io/badge/EMAIL-241343?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
-</div>
+</div><img src="./assets/divider.svg" width="100%" alt=""/>01 — The Engineer
+<img align="right" src="./assets/timelapse.gif" width="33%" alt="Creative development"/>I'm a Software Engineer with a Master's degree in Computer Engineering & Big Data. I build at the intersection of software engineering, artificial intelligence and creative technology, with an emphasis on reliable systems and thoughtful user experiences.
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+Languages: Arabic · English · French
+<br clear="both"/><img src="./assets/focus.svg" width="100%" alt="Software engineering, AI, cross-platform development and creative technology"/><img src="./assets/divider.svg" width="100%" alt=""/>02 — Technology Arsenal
+Discipline	Stack
+Languages	<img src="https://skillicons.dev/icons?i=python,ts,js,php,cs,cpp,c,java&amp;theme=dark&amp;perline=8" height="32" alt="Languages"/>
+Frontend & Mobile	<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&amp;theme=dark&amp;perline=8" height="32" alt="Frontend & Mobile"/>
+<sub>Ionic · Capacitor · Inertia.js</sub>
+Backend & Data	<img src="https://skillicons.dev/icons?i=fastapi,flask,laravel,nodejs,postgres,mysql,supabase,firebase&amp;theme=dark&amp;perline=8" height="32" alt="Backend & Data"/>
+<sub>REST APIs · SQLAlchemy · Alembic · Filament · Livewire · PL/SQL</sub>
+AI & Automation	<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv&amp;theme=dark&amp;perline=8" height="32" alt="AI & Automation"/>
+<sub>LLMs · RAG · AI Agents · NLP · STT/TTS · Pandas · NumPy · Selenium · Web Scraping</sub>
+Desktop & Creative	<img src="https://skillicons.dev/icons?i=electron,unity,unreal&amp;theme=dark&amp;perline=8" height="32" alt="Desktop & Creative"/>
+<sub>GSAP · Interactive 3D · UI/UX · Motion Design</sub>
+Cloud & DevOps	<img src="https://skillicons.dev/icons?i=docker,jenkins,linux,azure,gcp&amp;theme=dark&amp;perline=8" height="32" alt="Cloud & DevOps"/>
+<sub>CI/CD · Unix · PowerShell · FFmpeg · API Integration</sub>
+Developer Tools	<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&amp;theme=dark&amp;perline=8" height="32" alt="Developer Tools"/>
 
-## `01` — The Engineer
 
-<img align="right" src="./assets/timelapse.gif" width="33%" alt="Creative development"/>
-
-I'm a **Software Engineer** with a Master's degree in **Computer Engineering & Big Data**. I build at the intersection of software engineering, artificial intelligence and creative technology, with an emphasis on reliable systems and thoughtful user experiences.
-
-**Languages:** Arabic · English · French
-
-<br clear="both"/>
-
-<img src="./assets/focus.svg" width="100%" alt="Software engineering, AI, cross-platform development and creative technology"/>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-## `02` — Technology Arsenal
-
-| Discipline | Stack |
-|:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=python,ts,js,php,cs,cpp,c,java&amp;theme=dark&amp;perline=8" height="32" alt="Languages"/> |
-| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&amp;theme=dark&amp;perline=8" height="32" alt="Frontend & Mobile"/><br/><sub>Ionic · Capacitor · Inertia.js</sub> |
-| **Backend & Data** | <img src="https://skillicons.dev/icons?i=fastapi,flask,laravel,nodejs,postgres,mysql,supabase,firebase&amp;theme=dark&amp;perline=8" height="32" alt="Backend & Data"/><br/><sub>REST APIs · SQLAlchemy · Alembic · Filament · Livewire · PL/SQL</sub> |
-| **AI & Automation** | <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv&amp;theme=dark&amp;perline=8" height="32" alt="AI & Automation"/><br/><sub>LLMs · RAG · AI Agents · NLP · STT/TTS · Pandas · NumPy · Selenium · Web Scraping</sub> |
-| **Desktop & Creative** | <img src="https://skillicons.dev/icons?i=electron,unity,unreal&amp;theme=dark&amp;perline=8" height="32" alt="Desktop & Creative"/><br/><sub>GSAP · Interactive 3D · UI/UX · Motion Design</sub> |
-| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=docker,jenkins,linux,azure,gcp&amp;theme=dark&amp;perline=8" height="32" alt="Cloud & DevOps"/><br/><sub>CI/CD · Unix · PowerShell · FFmpeg · API Integration</sub> |
-| **Developer Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&amp;theme=dark&amp;perline=8" height="32" alt="Developer Tools"/> |
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-<!-- ==================== PROJECTS ==================== -->
-
-## `03` — Selected Works
-
-<div align="center">
-
-  
-
-  <p>
+<img src="./assets/divider.svg" width="100%" alt=""/><!-- ==================== PROJECTS ==================== -->03 — Selected Works
+<div align="center">  <p>
     A collection of personal, academic, and creative projects<br/>
     across software engineering, artificial intelligence, and game development.
-  </p>
-
-</div>
-
-<table>
+  </p></div><table>
   <tr>
     <td width="50%" valign="top">
       <img src="./assets/threadsofmemory.jpg" width="100%" alt="Threads of Memory"/>
@@ -119,28 +96,12 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
       <br/>
     </td>
   </tr>
-</table>
-
-<div align="center">
-
-  <sub>Professional and proprietary projects are intentionally excluded.</sub>
-
-  <br/>
+</table><div align="center">  <sub>Professional and proprietary projects are intentionally excluded.</sub>
 
   <a href="https://ilyass-portfolio.rf.gd/">
     <img src="https://img.shields.io/badge/DISCOVER_MORE_PROJECTS-7B3FE4?style=for-the-badge&logoColor=white" alt="Explore portfolio"/>
   </a>
-
-  <br/>
-
-  <img src="./assets/divider.svg" width="100%" alt=""/>
-
-</div>
-
-<!-- ==================== EXPERIENCE ==================== -->
-
-## `04` — Professional Journey
-
+  <img src="./assets/divider.svg" width="100%" alt=""/></div><!-- ==================== EXPERIENCE ==================== -->04 — Professional Journey
 <table>
   <tr>
     <td width="85" align="center">
@@ -213,16 +174,9 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
       <br/>
     </td>
   </tr>
-</table>
-
-<div align="center">
+</table><div align="center">
   <img src="./assets/divider.svg" width="100%" alt=""/>
-</div>
-
-<!-- ==================== EDUCATION ==================== -->
-
-## `05` — Academic Foundation
-
+</div><!-- ==================== EDUCATION ==================== -->05 — Academic Foundation
 <table>
   <tr>
     <td width="85" align="center">
@@ -264,12 +218,7 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
       <br/>
     </td>
   </tr>
-</table>
-
-<!-- ==================== RECOGNITION ==================== -->
-
-## `06` — Recognition
-
+</table><!-- ==================== RECOGNITION ==================== -->06 — Recognition
 <table>
   <tr>
     <td width="100" align="center">
@@ -282,14 +231,9 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
       <br/>
     </td>
   </tr>
-</table>
-
-<div align="center">
+</table><div align="center">
   <img src="./assets/divider.svg" width="100%" alt=""/>
-</div>
-
-## `07` — Engineering in Motion
-
+</div>07 — Engineering in Motion
 <div align="center">
 <picture>
     <source
@@ -302,15 +246,8 @@ I'm a **Software Engineer** with a Master's degree in **Computer Engineering & B
       width="100%"
       alt="Animated contribution graph"
       src="https://raw.githubusercontent.com/IlyassSt/IlyassSt/output/github-snake.svg"/>
-  </picture>
-
-<sub>Public contribution activity · Professional work is kept private.</sub>
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-<div align="center">
+  </picture><sub>Public contribution activity · Professional work is kept private.</sub>
+</div><img src="./assets/divider.svg" width="100%" alt=""/><div align="center">
   <img src="./assets/footer.svg" width="100%" alt="Never stop building — Curiosity, creativity, engineering"/>
   <p><a href="https://ilyass-portfolio.rf.gd/">Portfolio</a> · <a href="https://www.linkedin.com/in/ilyass-salout/">LinkedIn</a> · <a href="mailto:saloutilyass8@gmail.com">Email</a></p>
 </div>
